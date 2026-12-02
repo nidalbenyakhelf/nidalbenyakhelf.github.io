@@ -4,11 +4,18 @@
     {% include head.html %}
 </head>
 <body>
+    <!-- استدعاء الرأس (الصورة، الاسم، القائمة) -->
     {% include header.html %}
+    
+    <!-- منطقة المحتوى الرئيسي للصفحات -->
     <main class="site-main">
         {{ content }}
     </main>
+    
+    <!-- استدعاء الذيل -->
     {% include footer.html %}
+    
+    <!-- استدعاء الجافاسكربت في النهاية لتحسين الأداء -->
     <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>
