@@ -1,42 +1,37 @@
 ---
 layout: default
 title: "الاستوديو التقني والفني | Nidal Benyakhelf"
-description: "مشاريع برمجية، أعمال سينمائية، ومشاركات إعلامية."
+description: "أعمالي في البرمجة والسينما."
 ---
 
 <section class="section">
-  <h2 class="section-title">💻 البرمجيات مفتوحة المصدر</h2>
+  <h2 class="section-title">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    الأعمال الحالية
+  </h2>
+  
   <div class="links-grid">
-    <!-- [ضع هنا بطاقات مشاريعك: Wasel, Yoobify, Codestats] -->
-    <div class="duo-card card-green">
-      <h3>Wasel Platform</h3>
-      <p>[اكتب وصفاً مختصراً للمشروع والمشكلة التي يحلها]</p>
-    </div>
-    
-    <div class="duo-card card-blue">
-      <h3>Nuru Language Support</h3>
-      <p>مساهمة في تطوير أدوات للغة السواحيلية وتمكين المطورين.</p>
-    </div>
-  </div>
-</section>
+    <!-- Wasel -->
+    <a href="https://github.com/nidalbenyakhelf/wasel" target="_blank" class="duo-card card-green">
+      <h3>منصة وصل (Wasel)</h3>
+      <p>منصة لربط المتطوعين بالجمعيات.</p>
+    </a>
 
-<section class="section">
-  <h2 class="section-title">🎬 السينما والتصوير والصوت</h2>
-  <div class="links-grid">
-    <!-- [ضع هنا بطاقات لأفلامك الوثائقية أو صور الفوتوغرافية] -->
+    <!-- الفيلم القصير -->
     <div class="duo-card card-pink">
-      <h3>[عنوان الفيلم أو المشروع الفني]</h3>
-      <p>[وصف مختصر للعمل والرسالة التي يحملها]</p>
+      <h3>فيلم وثائقي قصير</h3>
+      <p>[عنوان الفيلم] - عمل سينمائي مستقل.</p>
     </div>
-  </div>
-</section>
 
-<section class="section">
-  <h2 class="section-title">🎙️ الإعلام والتواصل</h2>
-  <div class="links-grid">
-    <div class="duo-card card-orange">
-      <h3>ضيافة إذاعية | برنامج رواد</h3>
-      <p>مشاركة في إذاعة المدية مع الإعلامي عمر يخلف للحديث عن النشاطات والمبادرات الشبابية في الولاية.</p>
-    </div>
+    <!-- Nuru -->
+    <a href="https://github.com/nidalbenyakhelf/nuru-vscode" target="_blank" class="duo-card card-blue">
+      <h3>لغة Nuru</h3>
+      <p>مساهمة في تطوير أدوات للغة السواحيلية.</p>
+    </a>
+  </div>
+
+  <!-- باقي الأقسام الفرعية فارغة -->
+  <div style="margin-top: 40px; text-align: center; color: var(--text-secondary);">
+    <p>الموسيقى، التصوير، والمشاركات الإعلامية الأخرى <strong>قريباً</strong>.</p>
   </div>
 </section>
