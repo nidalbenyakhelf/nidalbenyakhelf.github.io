@@ -191,3 +191,16 @@ body.cursor-active .custom-cursor { display: block; }
   .platform-square { width: 44px; height: 44px; }
   .dropdown-content { min-width: 160px; }
 }
+/* === طوارئ إظهار الرأس === */
+.site-header {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.avatar, .site-name, .username-badge, .bio, .main-nav {
+    display: block !important; /* أو inline-flex حسب العنصر */
+    visibility: visible !important;
+}
