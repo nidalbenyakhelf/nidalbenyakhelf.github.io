@@ -1,30 +1,23 @@
 ---
 layout: default
-title: "المساهمات الدينية والقيمية | Nidal Benyakhelf"
-description: "أعمال تقنية وفنية ومبادرات خدمت الدين والمجتمع المسلم."
+title: "المساهمات الدينية | Nidal Benyakhelf"
+description: "أعمال تقنية وفنية ذات رسالة قيمية."
 ---
 
 <section class="section">
-  <h2 class="section-title">🕌 تجسيد القيم في العمل</h2>
-  <p class="bio-text">
-    أسعى لأن يكون إبداعي انعكاساً لقيمي. هنا أوثق الأعمال التي خدمت بها ديني ومجتمعي، 
-    سواء عبر التقنية، الفن، أو العمل المباشر.
-  </p>
-</section>
-
-<section class="section">
-  <h2 class="section-title">🛠️ مشاريع وأعمال ذات رسالة</h2>
+  <h2 class="section-title">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    تجسيد القيم في العمل
+  </h2>
+  
   <div class="links-grid">
-    <!-- [أضف هنا أي مشروع تقني أو فني خدم قضية دينية أو خيرية] -->
-    <div class="duo-card card-purple">
-      <h3>[اسم المشروع أو العمل]</h3>
-      <p>[وصف مختصر: كيف ساعد هذا العمل المجتمع أو عزز القيم الإسلامية؟]</p>
-    </div>
-    
-    <!-- مثال: -->
-    <div class="duo-card card-purple">
-      <h3>تأملات في الأخلاق الرقمية</h3>
-      <p>مقالات تربط بين المبادئ الإسلامية وممارساتنا في عالم التكنولوجيا.</p>
+    <!-- بطاقة قادمة بدلاً من المحتوى الوهمي -->
+    <div class="duo-card card-purple" style="opacity: 0.8;">
+      <h3>
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        قريباً
+      </h3>
+      <p>أعمل حالياً على توثيق الأعمال والمشاريع التي خدمت بها ديني ومجتمعي بشكل عملي وملموس.</p>
     </div>
   </div>
 </section>
