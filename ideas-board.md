@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "لوحة الأفكار | Nidal Benyakhelf"
-description: "مساحة مفتوحة للأفكار المستقبلية والمهام العلنية."
+description: "أفكار ومهام مستقبلية."
 ---
 
 <section class="section">
@@ -11,12 +11,12 @@ description: "مساحة مفتوحة للأفكار المستقبلية وال
   </h2>
   
   <div class="links-grid">
-    <div class="duo-card card-orange" style="opacity: 0.8;">
+    <div class="duo-card card-orange" style="opacity: 0.7;">
       <h3>
         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
         قريباً
       </h3>
-      <p>سيتم فتح هذه المساحة قريباً لمشاركة الأفكار المستقبلية وقائمة المهام العلنية بشفافية.</p>
+      <p>ستكون هذه المساحة مفتوحة soon لمشاركة الأفكار والمهام.</p>
     </div>
   </div>
 </section>
