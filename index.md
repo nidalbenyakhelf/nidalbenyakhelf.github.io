@@ -10,11 +10,11 @@ description: "مطور برمجيات، صانع أفلام، ومبادر مج�
     أجمع بين التقنية والإبداع لخدمة المجتمع والقيم. مساهم في لغة Nuru، وعضو في نادي بوليماتيس.
   </p>
   
-  <!-- شبكة الروابط الرئيسية -->
   <div class="links-grid" style="max-width: 800px; margin: 0 auto;">
+    <!-- تم تعديل الوصف ليكون علنياً -->
     <a href="/todo/" class="duo-card card-blue">
-      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg> المهام الخاصة</h3>
-      <p>مساحة شخصية لتنظيم الأولويات.</p>
+      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg> قائمة المهام العلنية</h3>
+      <p>شفافية كاملة حول ما أعمل عليه حالياً.</p>
     </a>
     
     <a href="/faith/" class="duo-card card-purple">
