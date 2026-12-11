@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "الاستوديو التقني والفني | Nidal Benyakhelf"
 description: "أعمالي في البرمجة والسينما."
 ---
