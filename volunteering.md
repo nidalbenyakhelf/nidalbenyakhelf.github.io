@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "التطوع والمبادرات | Nidal Benyakhelf"
 description: "أعمالي التطوعية مع الجمعيات والنوادي الطلابية."
 ---
