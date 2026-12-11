@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "نقاط التحول | Nidal Benyakhelf"
 description: "أشخاص غيّروا مساري."
 ---
