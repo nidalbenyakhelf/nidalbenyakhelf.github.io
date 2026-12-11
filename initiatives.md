@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "المبادرات والشراكات | Nidal Benyakhelf"
 description: "الجهات التي أعمل معها."
 ---
