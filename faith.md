@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "المساهمات الدينية | Nidal Benyakhelf"
 description: "أعمال ذات رسالة قيمية."
 ---
