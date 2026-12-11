@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "الأعمال السينمائية | Nidal Benyakhelf"
 description: "أفلام وثائقية وسيناريوهات للمخرج محمد نضال بنيخلف."
 ---
