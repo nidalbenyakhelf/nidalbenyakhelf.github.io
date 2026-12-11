@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "المشاريع البرمجية | Nidal Benyakhelf"
 description: "معرض المشاريع البرمجية لمحمد نضال بنيخلف."
 ---
