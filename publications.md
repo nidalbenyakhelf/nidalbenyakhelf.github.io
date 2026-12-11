@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default 
 title: "الإنتاج الأدبي والكتب | Nidal Benyakhelf"
 description: "مؤلفات وسيناريوهات لمحمد نضال بنيخلف."
 ---
