@@ -1,18 +1,20 @@
-<!DOCTYPE html> 
-<html lang="{{ page.lang | default: 'ar' }}" dir="{{ page.dir | default: 'rtl' }}">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 <head>
-    {% include head.html %}
+    <meta charset="UTF-8">
+    <title>اختبار</title>
+    <style>body { font-family: sans-serif; padding: 50px; text-align: center; }</style>
 </head>
 <body>
-    <!-- استدعاء الرأس -->
-    {% include header.html %} 
+    <h1 style="color: red;">إذا رأيت هذا النص، فالهيكل الأساسي سليم!</h1>
+    <p>المشكلة مؤكدة في استدعاء {% raw %}{% include header.html %}{% endraw %}</p>
     
-    <main class="site-main">
-        {{ content }}
-    </main>
-    
-    {% include footer.html %}
-    
-    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+    <!-- ضع كود الهيدر هنا مباشرة للتجربة -->
+    <header style="background: #f0f0f0; padding: 20px; margin-top: 20px;">
+        <img src="https://github.com/nidalbenyakhelf.png?size=100" style="border-radius: 50%;">
+        <h2>Mohamed Nidhal Benyakhelf</h2>
+    </header>
+
+    <main>{{ content }}</main>
 </body>
 </html>
