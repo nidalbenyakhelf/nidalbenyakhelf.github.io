@@ -1,46 +1,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- التحقق من الملكية -->
 <meta name="google-site-verification" content="{{ site.google_site_verification }}">
 
-<!-- العنوان والوصف الديناميكي -->
-<title>{% if page.title %}{{ page.title }}{% else %}Nidal Benyakhelf | محمد نضال بنيخلف - Developer & Filmmaker{% endif %}</title>
-<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}الموقع الرسمي للمبرمج وصانع الأفلام محمد نضال بنيخلف.{% endif %}">
+<title>{% if page.title %}{{ page.title }}{% else %}Nidal Benyakhelf | محمد نضال بنيخلف{% endif %}</title>
+<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}مطور برمجيات وصانع أفلام وثائقية.{% endif %}">
 <meta name="author" content="{{ site.author }}">
-<meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}, {% endif %}{{ site.base_keywords }}">
 
-<!-- Open Graph -->
-<meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}Nidal Benyakhelf | محمد نضال بنيخلف{% endif %}">
-<meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}مطور برمجيات ومخرج أفلام وثائقية.{% endif %}">
-<meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:type" content="{% if page.og_type %}{{ page.og_type }}{% else %}website{% endif %}">
-<meta property="og:image" content="https://github.com/nidalbenyakhelf.png?size=512">
-<meta property="og:locale" content="ar_DZ">
-
-<!-- الرابط الأساسي -->
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
-<!-- البيانات المنظمة JSON-LD -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mohamed Nidhal Benyakhelf",
-  "alternateName": ["Nidal Benyakhelf", "محمد نضال بنيخلف", "بن يخلف محمد نضال"],
   "url": "{{ page.url | absolute_url }}",
   "jobTitle": ["Software Developer", "Film Director"],
-  "knowsAbout": ["Software Development", "C++", "Python", "Filmmaking", "Documentary Directing"],
   "address": { "@type": "PostalAddress", "addressLocality": "Medea", "addressCountry": "DZ" },
-  "sameAs": [
-    "{{ site.social_links.github }}",
-    "{{ site.social_links.gitlab }}",
-    "{{ site.social_links.codeberg }}",
-    "{{ site.social_links.hashnode }}",
-    "{{ site.social_links.chess }}"
-  ]
+  "sameAs": ["{{ site.social_links.github }}"]
 }
 </script>
-
-<!-- استدعاء التنسيقات -->
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
