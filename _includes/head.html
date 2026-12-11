@@ -1,14 +1,14 @@
-<meta charset="UTF-8"> 
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="{{ site.google_site_verification }}">
 
+<!-- عنوان الصفحة الديناميكي -->
 <title>{% if page.title %}{{ page.title }}{% else %}Nidal Benyakhelf | محمد نضال بنيخلف{% endif %}</title>
-<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}مطور برمجيات وصانع أفلام وثائقية.{% endif %}">
-<meta name="author" content="{{ site.author }}">
+<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}مطور برمجيات وصانع أفلام وثائقية من المدية.{% endif %}">
 
-<link rel="canonical" href="{{ page.url | absolute_url }}">
+<!-- رابط التنسيقات الأساسي -->
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
+<!-- البيانات المنظمة المبسطة (JSON-LD) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -16,7 +16,6 @@
   "name": "Mohamed Nidhal Benyakhelf",
   "url": "{{ page.url | absolute_url }}",
   "jobTitle": ["Software Developer", "Film Director"],
-  "address": { "@type": "PostalAddress", "addressLocality": "Medea", "addressCountry": "DZ" },
-  "sameAs": ["{{ site.social_links.github }}"]
+  "address": { "@type": "PostalAddress", "addressLocality": "Medea", "addressCountry": "DZ" }
 }
 </script>
