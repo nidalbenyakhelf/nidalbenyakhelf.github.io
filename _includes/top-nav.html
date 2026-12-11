@@ -31,24 +31,29 @@
   
   <p class="bio">مطور برمجيات وصانع أفلام وثائقية من المدية.</p>
 
-  <!-- القائمة الرئيسية -->
+  <!-- القائمة الرئيسية المحدثة -->
   <nav class="main-nav">
     <ul>
       <li><a href="/" class="nav-link {% if page.url == '/' %}active{% endif %}">الرئيسية</a></li>
       
+      <!-- قائمة المنتجات المنسدلة الجديدة -->
       <li class="dropdown" tabindex="0">
-        <a href="#" class="nav-link">
-          المشاريع
+        <a href="/products/" class="nav-link {% if page.url contains '/products/' %}active{% endif %}">
+          المنتجات والإنتاج
           <svg class="icon" style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
         </a>
         <div class="dropdown-content">
-          <a href="/projects/" class="dropdown-item">البرمجيات</a>
-          <a href="/filmmaking/" class="dropdown-item">الأفلام</a>
-          <a href="/volunteering/" class="dropdown-item">التطوع</a>
+          <a href="/products/software/" class="dropdown-item">💻 البرامج والتطبيقات</a>
+          <a href="/products/books/" class="dropdown-item">📚 الكتب والمؤلفات</a>
+          <a href="/products/theater/" class="dropdown-item">🎭 المسرح والعروض</a>
+          <a href="/products/cinema/" class="dropdown-item">🎬 السينما والأفلام</a>
         </div>
       </li>
       
-      <li><a href="/cv/" class="nav-link">السيرة الذاتية</a></li>
+      <!-- روابط الأقسام الأخرى -->
+      <li><a href="/todo/" class="nav-link {% if page.url == '/todo/' %}active{% endif %}">المهام العلنية</a></li>
+      <li><a href="/faith/" class="nav-link {% if page.url == '/faith/' %}active{% endif %}">المساهمات الدينية</a></li>
+      <li><a href="/partners/" class="nav-link {% if page.url == '/partners/' %}active{% endif %}">الشراكات</a></li>
     </ul>
   </nav>
 </header>
