@@ -1,9 +1,53 @@
-<footer class="site-footer">
-  <div class="container">
-    <p>&copy; 2026 Mohamed Nidhal Benyakhelf. جميع الحقوق محفوظة.</p>
-    <div class="footer-links">
-      <a href="{{ site.social_links.github }}" target="_blank">GitHub</a>
-      <a href="mailto:your-email@example.com">تواصل معي</a>
+<footer class="site-footer" style="background: #f7f7f7; border-top: 2px solid var(--duo-gray); padding: 40px 20px; margin-top: 60px; text-align: center;">
+  <div style="max-width: 600px; margin: 0 auto;">
+    
+    <!-- روابط سريعة -->
+    <div style="display: flex; justify-content: center; gap: 16px; margin-bottom: 24px; flex-wrap: wrap;">
+      <a href="/" style="font-weight: 800; color: var(--text-main); text-decoration: none; font-size: 16px;">الرئيسية</a>
+      <a href="{{ site.social_links.github }}" target="_blank" style="font-weight: 800; color: var(--text-main); text-decoration: none; font-size: 16px;">GitHub</a>
+      <a href="mailto:nidalbenyakhelf@gmail.com" style="font-weight: 800; color: var(--text-main); text-decoration: none; font-size: 16px;">تواصل معي</a>
     </div>
+    
+    <!-- حقوق الملكية -->
+    <p style="color: #999; font-size: 14px; font-weight: 600; margin: 0;">
+      &copy; 2026 Mohamed Nidhal Benyakhelf. جميع الحقوق محفوظة.
+    </p>
+    
+    <!-- رسالة صغيرة -->
+    <p style="color: #bbb; font-size: 12px; margin-top: 8px;">
+      صُنع بحب ❤️ باستخدام Jekyll و GitHub Pages
+    </p>
+    
   </div>
 </footer>
+
+<!-- كود JavaScript لزر البلد واللغة -->
+<script>
+  // جلب بلد الزائر
+  fetch('https://ipapi.co/json/')
+    .then(response => response.json())
+    .then(data => {
+      const flagImg = document.getElementById('flagImg');
+      const countryName = document.getElementById('countryName');
+      const visitorFlag = document.getElementById('visitorFlag');
+      
+      if (data.country_code && data.country_name) {
+        flagImg.src = `https://flagcdn.com/w40/${data.country_code.toLowerCase()}.png`;
+        countryName.textContent = data.country_name;
+        visitorFlag.classList.add('loaded');
+      }
+    })
+    .catch(error => console.log('Location error:', error));
+
+  // قائمة اللغة
+  const langBtn = document.getElementById('langBtn');
+  const langDropdown = document.getElementById('langDropdown');
+  if(langBtn && langDropdown) {
+    langBtn.addEventListener('click', () => langDropdown.classList.toggle('active'));
+    document.addEventListener('click', (e) => {
+      if (!langBtn.contains(e.target) && !langDropdown.contains(e.target)) {
+        langDropdown.classList.remove('active');
+      }
+    });
+  }
+</script>
