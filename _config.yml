@@ -1,24 +1,5 @@
-# إعدادات الموقع الأساسية
 title: "Nidal Benyakhelf"
-description: "مطور برمجيات وصانع أفلام وثائقية من المدية."
+description: "مطور برمجيات وصانع أفلام وثائقية."
 url: "https://nidalbenyakhelf.github.io"
-baseurl: ""
-
-# إعدادات البناء الضرورية لـ GitHub Pages
 markdown: kramdown
 permalink: pretty
-timezone: Africa/Algiers
-
-# تأكد من تضمين المجلدات الخاصة بـ Jekyll
-include: [_includes, _layouts]
-
-# إعدادات الصفحة الرئيسية الافتراضية
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: default
-
-# روابط التواصل الاجتماعي (يمكنك تحديثها لاحقاً)
-social_links:
-  github: "https://github.com/nidalbenyakhelf"
