@@ -132,3 +132,29 @@ document.addEventListener('DOMContentLoaded', () => {
       }).catch(() => projContainer.innerHTML = '<p style="color:var(--text-secondary)">تعذر تحميل المشاريع.</p>');
   }
 });
+<script>
+  // كود جلب بلد الزائر
+  fetch('https://ipapi.co/json/')
+    .then(response => response.json())
+    .then(data => {
+      const flagImg = document.getElementById('flagImg');
+      const countryName = document.getElementById('countryName');
+      const visitorFlag = document.getElementById('visitorFlag');
+      
+      if (data.country_code && data.country_name) {
+        flagImg.src = `https://flagcdn.com/w40/${data.country_code.toLowerCase()}.png`;
+        countryName.textContent = data.country_name;
+        visitorFlag.classList.add('loaded'); // لإظهار العنصر بعد جلب البيانات
+      }
+    })
+    .catch(error => console.log('Error fetching location:', error));
+
+  // كود قائمة اللغة
+  const langBtn = document.getElementById('langBtn');
+  const langDropdown = document.getElementById('langDropdown');
+  if(langBtn && langDropdown) {
+    langBtn.addEventListener('click', () => {
+      langDropdown.classList.toggle('active');
+    });
+  }
+</script>
