@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Nidal Benyakhelf | محمد نضال بن يخلف"
+title: "Nidal Benyakhelf | بن يخلف محمد نضال"
 description: "مصمم."
 ---
 
@@ -13,17 +13,28 @@ description: "مصمم."
     --text-main: #3c3c3c;
   }
   .container { max-width: 600px; margin: 0 auto; padding: 0 20px 60px; }
-  h2.section-title { font-size: 22px; font-weight: 800; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  
+  h2.section-title { 
+    font-size: 22px; font-weight: 800; margin-bottom: 16px; 
+    display: flex; align-items: center; gap: 8px; color: var(--text-main);
+  }
   
   .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  
   .project-card {
     display: flex; flex-direction: column; justify-content: center; align-items: center;
     padding: 24px 16px; border-radius: 16px; text-decoration: none;
     font-weight: 800; font-size: 18px; text-align: center; color: white;
-    transition: transform 0.1s; cursor: pointer; min-height: 140px;
+    transition: transform 0.1s, box-shadow 0.1s; cursor: pointer; min-height: 140px;
     border-bottom-width: 5px; border-bottom-style: solid;
   }
-  .project-card:active { transform: translateY(5px); border-bottom-width: 0; margin-bottom: 5px; }
+  
+  /* تأثير الضغط ثلاثي الأبعاد */
+  .project-card:active { 
+    transform: translateY(5px); 
+    border-bottom-width: 0; 
+    margin-bottom: 5px; 
+  }
   
   .c-green { background: var(--duo-green); border-color: var(--duo-green-dark); }
   .c-blue { background: var(--duo-blue); border-color: var(--duo-blue-dark); }
@@ -41,27 +52,29 @@ description: "مصمم."
   </h2>
   
   <div class="projects-grid">
-    <!-- Nuru -->
+    <!-- Nuru (رابط فعلي) -->
     <a href="https://github.com/nidalbenyakhelf/nuru-vscode" target="_blank" class="project-card c-blue">
       <div>Nuru Lang</div>
       <div class="sub-text">أدوات اللغة السواحيلية</div>
     </a>
 
-    <!-- لغات يافعة حديثة (أمثلة) -->
-    <div class="project-card c-green">
+    <!-- Zig (رابط فعلي للمستودع الرسمي) -->
+    <a href="https://github.com/ziglang/zig" target="_blank" class="project-card c-green">
       <div>Zig Language</div>
       <div class="sub-text">برمجة أنظمة آمنة</div>
-    </div>
+    </a>
 
-    <div class="project-card c-pink">
+    <!-- Rust (رابط فعلي للمستودع الرسمي) -->
+    <a href="https://github.com/rust-lang/rust" target="_blank" class="project-card c-pink">
       <div>Rust Ecosystem</div>
       <div class="sub-text">أداء وأمان عالي</div>
-    </div>
+    </a>
 
-    <div class="project-card c-orange">
+    <!-- Mojo (رابط فعلي لمستودع Modular) -->
+    <a href="https://github.com/modularml/mojo" target="_blank" class="project-card c-orange">
       <div>Mojo AI</div>
       <div class="sub-text">لغة ذكاء اصطناعي</div>
-    </div>
+    </a>
   </div>
 
 </div>
