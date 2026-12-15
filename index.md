@@ -29,7 +29,6 @@ description: "مصمم."
     border-bottom-width: 5px; border-bottom-style: solid;
   }
   
-  /* تأثير الضغط ثلاثي الأبعاد */
   .project-card:active { 
     transform: translateY(5px); 
     border-bottom-width: 0; 
@@ -52,25 +51,21 @@ description: "مصمم."
   </h2>
   
   <div class="projects-grid">
-    <!-- Nuru (رابط فعلي) -->
     <a href="https://github.com/nidalbenyakhelf/nuru-vscode" target="_blank" class="project-card c-blue">
       <div>Nuru Lang</div>
       <div class="sub-text">أدوات اللغة السواحيلية</div>
     </a>
 
-    <!-- Zig (رابط فعلي للمستودع الرسمي) -->
     <a href="https://github.com/ziglang/zig" target="_blank" class="project-card c-green">
       <div>Zig Language</div>
       <div class="sub-text">برمجة أنظمة آمنة</div>
     </a>
 
-    <!-- Rust (رابط فعلي للمستودع الرسمي) -->
     <a href="https://github.com/rust-lang/rust" target="_blank" class="project-card c-pink">
       <div>Rust Ecosystem</div>
       <div class="sub-text">أداء وأمان عالي</div>
     </a>
 
-    <!-- Mojo (رابط فعلي لمستودع Modular) -->
     <a href="https://github.com/modularml/mojo" target="_blank" class="project-card c-orange">
       <div>Mojo AI</div>
       <div class="sub-text">لغة ذكاء اصطناعي</div>
