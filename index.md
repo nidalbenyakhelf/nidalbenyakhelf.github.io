@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Nidal Benyakhelf | محمد نضال بنيخلف"
-description: "مطور برمجيات وصانع أفلام وثائقية."
+title: "Nidal Benyakhelf | محمد نضال بن يخلف"
+description: "مصمم."
 ---
 
 <style>
